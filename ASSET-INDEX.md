@@ -39,5 +39,30 @@ Raw base: `https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cas
 - `assets/solo/19-maryam.webp` — Maryam (teal hijab, globe) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/19-maryam.webp
 - `assets/solo/20-akash.webp` — Akash (neat side-parted hair, rocket t-shirt, paper plane, full-length olive pants) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/20-akash.webp
 
+## Mega sheets (expressions / mouth faces / poses, all 20)
+
+Mega sheet layout (every character): top row 6 expressions (normal smile, big laugh, surprised, sad, mild angry, shy), middle row 4 mouth faces (closed, small o, big a, smile teeth), bottom row 4 poses (front, side, walking, signature action); exact bhodro dress, neat hair/cap front/hijab and signature prop in locked hand in every cell. Definitions in `ANIMATION-AND-LIPSYNC.md`.
+
+- `assets/mega/01-rafi-mega.webp` — Rafi mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/01-rafi-mega.webp
+- `assets/mega/02-tanu-mega.webp` — Tanu mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/02-tanu-mega.webp
+- `assets/mega/03-shanto-mega.webp` — Shanto mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/03-shanto-mega.webp
+- `assets/mega/04-milon-mega.webp` — Milon mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/04-milon-mega.webp
+- `assets/mega/05-priya-mega.webp` — Priya mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/05-priya-mega.webp
+- `assets/mega/06-hilal-mega.webp` — Hilal mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/06-hilal-mega.webp
+- `assets/mega/07-nabil-mega.webp` — Nabil mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/07-nabil-mega.webp
+- `assets/mega/08-tara-mega.webp` — Tara mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/08-tara-mega.webp
+- `assets/mega/09-rasel-mega.webp` — Rasel mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/09-rasel-mega.webp
+- `assets/mega/10-ayesha-mega.webp` — Ayesha mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/10-ayesha-mega.webp
+- `assets/mega/11-arif-mega.webp` — Arif mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/11-arif-mega.webp
+- `assets/mega/12-mimi-mega.webp` — Mimi mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/12-mimi-mega.webp
+- `assets/mega/13-yusuf-mega.webp` — Yusuf mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/13-yusuf-mega.webp
+- `assets/mega/14-rohan-mega.webp` — Rohan mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/14-rohan-mega.webp
+- `assets/mega/15-shapla-mega.webp` — Shapla mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/15-shapla-mega.webp
+- `assets/mega/16-golu-mega.webp` — Golu mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/16-golu-mega.webp
+- `assets/mega/17-maya-mega.webp` — Maya mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/17-maya-mega.webp
+- `assets/mega/18-kamal-kaka-mega.webp` — Kamal Kaka mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/18-kamal-kaka-mega.webp
+- `assets/mega/19-maryam-mega.webp` — Maryam mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/19-maryam-mega.webp
+- `assets/mega/20-akash-mega.webp` — Akash mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/20-akash-mega.webp
+
 ## Documents
-- `README.md`, `CHARACTER-BIBLE-FULL.md`, `CHARACTER-LOW-TOKEN.md`, `PLAN.md`, `EPISODE-RULES.md`, `ASSET-INDEX.md`
+- `README.md`, `CHARACTER-BIBLE-FULL.md`, `CHARACTER-LOW-TOKEN.md`, `RELATIONSHIPS.md`, `ANIMATION-AND-LIPSYNC.md`, `CONTINUITY.md`, `PLAN.md`, `EPISODE-RULES.md`, `ASSET-INDEX.md`
