@@ -6,6 +6,7 @@ Single source of truth for character consistency. Give this file (or the repo li
 - Detailed colourful webtoon/anime cartoon, clean line art, big expressive eyes, gorgeous saturated colours. NOT stickman, NOT doodle, NOT black-and-white, NOT cute-baby/chibi style.
 - Every character's teeth human-like. Correct hands (5 fingers), no extra limbs, no distorted faces.
 - Dress modern but decent/modest: loose fit, no ripped/tight clothing, no exposed midriff. Children learn good manners from this series.
+- **Bhodro dress + bhodro hairstyle for every character (locked, Noman 2026-12-25): neat hair (no mohawk/topknot/messy styles), caps worn properly facing front, loose full-length clothing, full pants for boys, long dress/kurti/hijab for girls, no shorts, no short skirts, no tight/ripped, no exposed midriff.**
 - Kids are Bangladeshi, age 8-12. Kamal Kaka is an adult (~38) and always clearly taller than every kid.
 - No text, letters, numbers or watermark inside generated images. Names/labels come from filenames or code overlays only.
 - Same face, hair, dress colours, prop and voice for a character in every episode. Signature items never move to another character.
@@ -20,8 +21,8 @@ Kamal Kaka 172 > Nabil 146 > Rohan 143 > Rafi 142 > Milon 141 = Akash 141 > Shan
 
 - Priya deep rose kurti #E11D63 vs Ayesha baby-pink hijab #F9C6D8: Priya is dark/saturated, Ayesha is pale. Never swap.
 - Hilal mustard-yellow panjabi #F2B705 vs Yusuf mint panjabi: different colour family, plus Hilal has crescent locket, Yusuf has white tupi + tasbih.
-- Tanu red cap BACKWARDS vs Mimi red bow + red umbrella: cap vs bow, never both on same character.
-- Rasel green cap FORWARDS vs Tanu red cap BACKWARDS.
+- Tanu red cap worn properly facing front vs Mimi red bow + red umbrella: cap vs bow, never both on same character.
+- Rasel green cap vs Tanu red cap: both worn properly facing front, told apart by colour (green vs red) and Tanu's lightning t-shirt.
 - Maryam teal hijab #0E7C86 vs Ayesha baby-pink hijab: never swap hijab colours.
 
 
@@ -43,15 +44,15 @@ Kamal Kaka 172 > Nabil 146 > Rohan 143 > Rafi 142 > Milon 141 = Akash 141 > Shan
 ### 2. Tanu — Core team
 - Age: 10 | Height: 136 cm | Body/posture: lean, bouncy posture, always moving
 - Skin tone: medium brown | Face: round-oval, mischievous grin | Hair: short black hair under cap | Eyes: big dark, playful
-- Dress (exact): red cap #DC2626 worn BACKWARDS, navy t-shirt #1E40AF with big yellow lightning bolt #FACC15, khaki knee-length shorts #C2B280
+- Dress (exact): red cap #DC2626 worn properly facing front, neat hair under cap, navy t-shirt #1E40AF with big yellow lightning bolt #FACC15, full-length khaki pants #C2B280
 - Shoes: red-white sneakers
-- Prop/signature: backwards red cap (signature, no hand prop) | Signature colour: red + lightning yellow
+- Prop/signature: red cap worn properly facing front (signature, no hand prop) | Signature colour: red + lightning yellow
 - Personality: comedy energy, moja kore, kintu mon bhalo
 - Weakness/flaw (comedy + lesson source): beshi lafalafi, kothar majhe dhuke jay
 - Catchphrase: "Arey wah, joss to!"
 - Voice: boy 10, slightly high pitch, fast playful, clear. No noisy child voice; clear and sweet. Older = deeper.
 - Story role: comic relief, hook-e hasi ane
-- Consistency lock (do/don't): cap ALWAYS ulto (backwards); lightning bolt always yellow on navy. Do not change face, hair, dress colour, prop hand, or voice between episodes.
+- Consistency lock (do/don't): cap ALWAYS properly facing front, kokhono ulto na; lightning bolt always yellow on navy. Do not change face, hair, dress colour, prop hand, or voice between episodes.
 
 ### 3. Shanto — Core team
 - Age: 11 | Height: 140 cm | Body/posture: slim, calm straight posture
@@ -159,16 +160,16 @@ Kamal Kaka 172 > Nabil 146 > Rohan 143 > Rafi 142 > Milon 141 = Akash 141 > Shan
 
 ### 11. Arif — Values/guide
 - Age: 11 | Height: 140 cm | Body/posture: slim artistic, thoughtful posture
-- Skin tone: medium brown | Face: oval, thoughtful soft smile | Hair: hair tied in small topknot/bun on top | Eyes: big dark, dreamy
+- Skin tone: medium brown | Face: oval, thoughtful soft smile | Hair: neat short black hair with tidy side parting | Eyes: big dark, dreamy
 - Dress (exact): maroon sweater #7F1D1D with big cream star on chest, dark trousers
 - Shoes: maroon-white sneakers
-- Prop/signature: topknot bun + star sweater (signature) | Signature colour: maroon + cream star
+- Prop/signature: neat side-parted hair + maroon star sweater (signature) | Signature colour: maroon + cream star
 - Personality: shilpi mon, aake, rong diye bujhiye bole
 - Weakness/flaw (comedy + lesson source): nijer jogote hariye jay
 - Catchphrase: "Rong diye bujhiye dii!"
 - Voice: boy 11, soft medium pitch, slow artistic. No noisy child voice; clear and sweet. Older = deeper.
 - Story role: shilpo/srijon, chobi diye shikkha
-- Consistency lock (do/don't): mathar khopa (topknot) + maroon star sweater always. Do not change face, hair, dress colour, prop hand, or voice between episodes.
+- Consistency lock (do/don't): neat side-parted hair + maroon star sweater always, kokhono khopa/topknot na. Do not change face, hair, dress colour, prop hand, or voice between episodes.
 
 ### 12. Mimi — Play/fun/nature
 - Age: 9 | Height: 128 cm | Body/posture: smallest girl, cute-but-not-baby, bouncy
@@ -199,7 +200,7 @@ Kamal Kaka 172 > Nabil 146 > Rohan 143 > Rafi 142 > Milon 141 = Akash 141 > Shan
 ### 14. Rohan — Play/fun/nature
 - Age: 11 | Height: 143 cm | Body/posture: athletic sporty posture
 - Skin tone: medium-deep brown | Face: oval, sporty confident grin | Hair: short sporty black hair | Eyes: big dark, energetic
-- Dress (exact): red-white sporty jersey t-shirt, dark sporty trousers/shorts decent length, beige bandage on LEFT cheek
+- Dress (exact): red-white sporty jersey t-shirt, full-length black track pants, beige bandage on LEFT cheek
 - Shoes: sporty sneakers
 - Prop/signature: football under LEFT arm, cheek bandage | Signature colour: jersey red-white
 - Personality: football pagol, doler jonno khele, har mane na
@@ -211,7 +212,7 @@ Kamal Kaka 172 > Nabil 146 > Rohan 143 > Rafi 142 > Milon 141 = Akash 141 > Shan
 
 ### 15. Shapla — Play/fun/nature
 - Age: 10 | Height: 136 cm | Body/posture: slim gentle, caring posture
-- Skin tone: warm medium brown | Face: oval, gentle nature smile | Hair: long wavy black hair, sunflower hair clip | Eyes: big dark, caring
+- Skin tone: warm medium brown | Face: oval, gentle nature smile | Hair: neat side braid over one shoulder, sunflower hair clip | Eyes: big dark, caring
 - Dress (exact): leaf-green kurti #22C55E tone #15803D, cream trousers
 - Shoes: green flat shoes
 - Prop/signature: small potted green plant in BOTH hands, sunflower clip | Signature colour: leaf green + sunflower yellow
@@ -238,7 +239,7 @@ Kamal Kaka 172 > Nabil 146 > Rohan 143 > Rafi 142 > Milon 141 = Akash 141 > Shan
 ### 17. Maya — Science/detective
 - Age: 10 | Height: 135 cm | Body/posture: slim inventive, excited posture
 - Skin tone: medium brown | Face: oval, inventive bright smile | Hair: two hair buns on sides of head | Eyes: big dark, inventive
-- Dress (exact): coral-pink top #FB7185, denim skirt over white leggings, modest
+- Dress (exact): long modest coral-pink frock/kurti dress #FB7185 reaching below the knees, white leggings underneath
 - Shoes: coral-white shoes
 - Prop/signature: small silver robot toy in BOTH hands | Signature colour: coral + silver robot
 - Personality: robot/invention pagol, baniye porikkha kore
@@ -276,8 +277,8 @@ Kamal Kaka 172 > Nabil 146 > Rohan 143 > Rafi 142 > Milon 141 = Akash 141 > Shan
 
 ### 20. Akash — Science/detective
 - Age: 11 | Height: 141 cm | Body/posture: slim dreamer, looking-up posture
-- Skin tone: medium brown | Face: oval, big-dream grin | Hair: mohawk hairstyle black | Eyes: big dark, dreaming
-- Dress (exact): dark blue t-shirt #1E3A8A with white rocket print, olive knee-length cargo shorts
+- Skin tone: medium brown | Face: oval, big-dream grin | Hair: neat short black hair with tidy side parting | Eyes: big dark, dreaming
+- Dress (exact): dark blue t-shirt #1E3A8A with white rocket print, full-length olive pants
 - Shoes: blue-white sneakers
 - Prop/signature: white paper plane in RIGHT hand raised | Signature colour: dark blue + rocket white
 - Personality: rocket/plane shopno, boro hote chay, akash chhute chay
@@ -285,4 +286,4 @@ Kamal Kaka 172 > Nabil 146 > Rohan 143 > Rafi 142 > Milon 141 = Akash 141 > Shan
 - Catchphrase: "Ekdin akash-e urbo!"
 - Voice: boy 11, excited medium pitch, dreamy energy. No noisy child voice; clear and sweet. Older = deeper.
 - Story role: shopno/lokkho, biggan utsaho
-- Consistency lock (do/don't): mohawk + rocket t-shirt + kagoj er plane right hand always. Do not change face, hair, dress colour, prop hand, or voice between episodes.
+- Consistency lock (do/don't): neat side-parted hair + rocket t-shirt + kagoj er plane right hand always. Do not change face, hair, dress colour, prop hand, or voice between episodes.

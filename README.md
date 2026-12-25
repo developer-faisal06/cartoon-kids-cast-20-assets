@@ -4,12 +4,14 @@ Noman's new 20-character Bangladeshi kids cartoon cast package: character bible,
 
 Repo: https://github.com/developer-faisal06/cartoon-kids-cast-20-assets (public, so the raw image links below load everywhere). This cast is separate from the locked 10-character cast in `developer-faisal06/cartoon-cast-assets`; that cast/repo is untouched.
 
+- **Bhodro dress + bhodro hairstyle for every character (locked, Noman 2026-12-25): neat hair (no mohawk/topknot/messy styles), caps worn properly facing front, loose full-length clothing, full pants for boys, long dress/kurti/hijab for girls, no shorts, no short skirts, no tight/ripped, no exposed midriff.**
+
 ## Cast
 
 | # | Character | Group | Signature | Solo reference |
 |---|---|---|---|---|
 | 1 | Rafi | Core team | curly hair, orange hoodie, teal backpack | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/01-rafi.webp) |
-| 2 | Tanu | Core team | backwards red cap, lightning t-shirt | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/02-tanu.webp) |
+| 2 | Tanu | Core team | red cap worn properly facing front, lightning t-shirt, full-length khaki pants | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/02-tanu.webp) |
 | 3 | Shanto | Core team | glasses, book in left hand, calm | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/03-shanto.webp) |
 | 4 | Milon | Core team | gamchha around neck, village boy | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/04-milon.webp) |
 | 5 | Priya | Core team | two braids, deep rose pink kurti | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/05-priya.webp) |
@@ -18,16 +20,16 @@ Repo: https://github.com/developer-faisal06/cartoon-kids-cast-20-assets (public,
 | 8 | Tara | Science/detective | ponytail, telescope | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/08-tara.webp) |
 | 9 | Rasel | Play/fun/nature | green cap forwards, overalls | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/09-rasel.webp) |
 | 10 | Ayesha | Core team | baby-pink hijab, notebook | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/10-ayesha.webp) |
-| 11 | Arif | Values/guide | topknot bun, maroon star sweater | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/11-arif.webp) |
+| 11 | Arif | Values/guide | neat side-parted hair, maroon star sweater | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/11-arif.webp) |
 | 12 | Mimi | Play/fun/nature | bob hair, red bow, red umbrella | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/12-mimi.webp) |
 | 13 | Yusuf | Values/guide | white tupi, mint panjabi, tasbih | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/13-yusuf.webp) |
-| 14 | Rohan | Play/fun/nature | cheek bandage, football | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/14-rohan.webp) |
-| 15 | Shapla | Play/fun/nature | sunflower clip, potted plant | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/15-shapla.webp) |
+| 14 | Rohan | Play/fun/nature | cheek bandage, football, full-length black track pants | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/14-rohan.webp) |
+| 15 | Shapla | Play/fun/nature | neat side braid, sunflower clip, potted plant | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/15-shapla.webp) |
 | 16 | Golu | Play/fun/nature | chubby, ice-cream | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/16-golu.webp) |
-| 17 | Maya | Science/detective | two buns, small robot | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/17-maya.webp) |
+| 17 | Maya | Science/detective | two neat buns, long coral-pink dress, small robot | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/17-maya.webp) |
 | 18 | Kamal Kaka | Values/guide | adult teacher/kaka, bag on shoulder | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/18-kamal-kaka.webp) |
 | 19 | Maryam | Science/detective | teal hijab, globe | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/19-maryam.webp) |
-| 20 | Akash | Science/detective | mohawk, rocket t-shirt, paper plane | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/20-akash.webp) |
+| 20 | Akash | Science/detective | neat side-parted hair, rocket t-shirt, paper plane, full-length olive pants | [solo](https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/20-akash.webp) |
 
 Groups: **Core team** Rafi, Priya, Shanto, Tanu, Ayesha, Milon · **Science/detective** Nabil, Tara, Maya, Akash, Maryam · **Play/fun/nature** Rasel, Rohan, Golu, Mimi, Shapla · **Values/guide** Hilal, Yusuf, Arif, Kamal Kaka.
 
