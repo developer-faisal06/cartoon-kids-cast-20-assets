@@ -1,0 +1,41 @@
+# Asset Index
+
+Raw base: `https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/`
+
+## Group cast sheets (2048x1152 webp, 5 characters each, full body, plain light background)
+
+- `assets/cast-01-05.webp` — Rafi, Tanu, Shanto, Milon, Priya (left to right) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/cast-01-05.webp
+- `assets/cast-06-10.webp` — Hilal, Nabil, Tara, Rasel, Ayesha — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/cast-06-10.webp
+- `assets/cast-11-15.webp` — Arif, Mimi, Yusuf, Rohan, Shapla — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/cast-11-15.webp
+- `assets/cast-16-20.webp` — Golu, Maya, Kamal Kaka (adult, taller), Maryam, Akash — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/cast-16-20.webp
+
+## Background sheets (2048x1152 webp, 3 panels each, no people, no readable text)
+
+- `assets/backgrounds-1.webp` — school yard | library | science corner — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/backgrounds-1.webp
+- `assets/backgrounds-2.webp` — village road/paddy/pond | bazaar with rickshaw | tea stall-reading room — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/backgrounds-2.webp
+
+## Solo character references (cropped from group sheets, all 20 clean)
+
+- `assets/solo/01-rafi.webp` — Rafi (curly hair, orange hoodie, teal backpack) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/01-rafi.webp
+- `assets/solo/02-tanu.webp` — Tanu (backwards red cap, lightning t-shirt) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/02-tanu.webp
+- `assets/solo/03-shanto.webp` — Shanto (glasses, book in left hand, calm) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/03-shanto.webp
+- `assets/solo/04-milon.webp` — Milon (gamchha around neck, village boy) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/04-milon.webp
+- `assets/solo/05-priya.webp` — Priya (two braids, deep rose pink kurti) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/05-priya.webp
+- `assets/solo/06-hilal.webp` — Hilal (yellow panjabi, crescent-moon locket) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/06-hilal.webp
+- `assets/solo/07-nabil.webp` — Nabil (headphone, magnifying glass, detective) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/07-nabil.webp
+- `assets/solo/08-tara.webp` — Tara (ponytail, telescope) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/08-tara.webp
+- `assets/solo/09-rasel.webp` — Rasel (green cap forwards, overalls) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/09-rasel.webp
+- `assets/solo/10-ayesha.webp` — Ayesha (baby-pink hijab, notebook) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/10-ayesha.webp
+- `assets/solo/11-arif.webp` — Arif (topknot bun, maroon star sweater) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/11-arif.webp
+- `assets/solo/12-mimi.webp` — Mimi (bob hair, red bow, red umbrella) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/12-mimi.webp
+- `assets/solo/13-yusuf.webp` — Yusuf (white tupi, mint panjabi, tasbih) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/13-yusuf.webp
+- `assets/solo/14-rohan.webp` — Rohan (cheek bandage, football) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/14-rohan.webp
+- `assets/solo/15-shapla.webp` — Shapla (sunflower clip, potted plant) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/15-shapla.webp
+- `assets/solo/16-golu.webp` — Golu (chubby, ice-cream) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/16-golu.webp
+- `assets/solo/17-maya.webp` — Maya (two buns, small robot) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/17-maya.webp
+- `assets/solo/18-kamal-kaka.webp` — Kamal Kaka (adult teacher/kaka, bag on shoulder) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/18-kamal-kaka.webp
+- `assets/solo/19-maryam.webp` — Maryam (teal hijab, globe) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/19-maryam.webp
+- `assets/solo/20-akash.webp` — Akash (mohawk, rocket t-shirt, paper plane) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/20-akash.webp
+
+## Documents
+- `README.md`, `CHARACTER-BIBLE-FULL.md`, `CHARACTER-LOW-TOKEN.md`, `PLAN.md`, `EPISODE-RULES.md`, `ASSET-INDEX.md`
