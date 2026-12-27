@@ -12,6 +12,7 @@ You have everything you need in this repo. Do not ask for character details, bac
    - 2 minutes = 4 parts x 30 seconds, stitched into one file.
    - Short Bengali dialogue, punchline at the end, max 3 speaking characters.
    - Dialogue comes from the characters' mouths; the speaking character's mouth must move with the voice. No narrator.
+   - Compress the final video to a small file size at 480p (good quality for Facebook) before sending.
    - Send the final video file only, no explanation.
    - If direct video generation is unavailable in your account, say so clearly in one line. Do not send an image or motion video instead.
 5. **If no story is given, ask only for the story in one short line.** Nothing else.
