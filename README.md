@@ -8,8 +8,8 @@ You have everything you need in this repo. Do not ask for character details, bac
 2. **Use only these characters, backgrounds, style, and voices.** Do not invent new characters or change outfits, hair, or colours.
 3. **Dialogue is not fixed.** Write fresh dialogue for each story. Catchphrases in the files are voice-test examples only.
 4. **If the user gives a story, make the video directly** (direct video generation only — no assembled/motion video from images):
-   - 30 seconds = 6 short clips stitched into one file.
-   - 2 minutes = 4 parts x 30 seconds, stitched into one file.
+   - **Duration is not a target (locked): do not stretch or cut the video to hit 30 seconds, 2 minutes, or any minute count. The video length follows the prompt/story/dialogue given — however long the prompt needs, that is the video length. Use as many short clips/parts as the dialogue needs and stitch them into one file.**
+   - **Speech speed (locked): medium, slightly faster than normal, clear so everyone understands every word; never very slow or dragging, never rushed.**
    - Short Bengali dialogue, punchline at the end, max 3 speaking characters.
    - Dialogue comes from the characters' mouths; the speaking character's mouth must move with the voice. No narrator.
    - **Consistency within one video (locked): different videos may start differently and change between videos — that is fine. But inside one video, whatever background/place and look it starts with must stay exactly the same through the whole video, all clips and parts: background/place, character faces, outfits, hairstyles, colours, props, voices, lighting, and art style never change mid-video. Each new clip continues from the previous clip's exact look.**
