@@ -12,7 +12,7 @@ You have everything you need in this repo. Do not ask for character details, bac
    - 2 minutes = 4 parts x 30 seconds, stitched into one file.
    - Short Bengali dialogue, punchline at the end, max 3 speaking characters.
    - Dialogue comes from the characters' mouths; the speaking character's mouth must move with the voice. No narrator.
-   - **Consistency (locked): across every clip and every part of the full video, the background/place, character faces, outfits, hairstyles, colours, props, voices, lighting, and art style must stay exactly the same — nothing changes mid-video. Each new clip must continue from the previous clip's exact look.**
+   - **Consistency within one video (locked): different videos may start differently and change between videos — that is fine. But inside one video, whatever background/place and look it starts with must stay exactly the same through the whole video, all clips and parts: background/place, character faces, outfits, hairstyles, colours, props, voices, lighting, and art style never change mid-video. Each new clip continues from the previous clip's exact look.**
    - Compress the final video to a small file size at 480p (good quality for Facebook) before sending.
    - Send the final video file only, no explanation.
    - If direct video generation is unavailable in your account, say so clearly in one line. Do not send an image or motion video instead.
