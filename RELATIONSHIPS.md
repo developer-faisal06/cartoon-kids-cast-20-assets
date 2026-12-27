@@ -2,14 +2,14 @@
 
 How the cast bonds, argues kindly, and drives story. Companion to `CHARACTER-BIBLE-FULL.md` (per-character closest/friction) and `CONTINUITY.md` (relationship changes persist, never reset).
 
-- **Bhodro dress + bhodro hairstyle for every character (locked, Noman 2026-12-25): neat hair (no mohawk, no topknot, no messy styles), caps worn properly facing front and never backwards, loose full-length clothing, full pants for boys, long dress/kurti/hijab for girls, no shorts, no short skirts, no tight/ripped clothing, no exposed midriff.**
+- **Decent dress + decent hairstyle for every character (locked, Noman 2026-12-25): neat hair (no mohawk, no topknot, no messy styles), caps worn properly facing front and never backwards, loose full-length clothing, full pants for boys, long dress/kurti/hijab for girls, no shorts, no short skirts, no tight/ripped clothing, no exposed midriff.**
 
 ## Group bonds
 
 - **Core team (Rafi, Priya, Shanto, Tanu, Ayesha, Milon):** the everyday family. Rafi leads, Priya holds hearts, Shanto thinks, Tanu laughs, Ayesha remembers, Milon grounds them in real life. Their bond is tested by hurry vs patience and healed by listening. Any Core trio can carry a manners/life-skills episode.
 - **Science/detective (Nabil, Tara, Maya, Akash, Maryam):** the questioners. Nabil proves, Tara wonders, Maya builds, Akash dreams, Maryam connects to the world. Their bond is curiosity with discipline; friction is method (proof vs hope vs trial), never intelligence-shaming.
 - **Play/fun/nature (Rasel, Rohan, Golu, Mimi, Shapla):** the joyful doers. Rasel makes, Rohan plays fair, Golu shares, Mimi prepares, Shapla protects green life. Their bond is play with care; friction is speed vs safety, healed by buddy systems.
-- **Values/guide (Hilal, Yusuf, Arif, Kamal Kaka):** the gentle compass. Hilal hopes, Yusuf respects, Arif pictures feelings, Kamal Kaka stories the lesson home. Their bond is adob-kayda lived, not lectured; they enter when a quarrel needs cooling or a promise needs keeping.
+- **Values/guide (Hilal, Yusuf, Arif, Kamal Kaka):** the gentle compass. Hilal hopes, Yusuf respects, Arif pictures feelings, Kamal Kaka stories the lesson home. Their bond is good manners lived, not lectured; they enter when a quarrel needs cooling or a promise needs keeping.
 
 Cross-group rule: every episode's max-3 speakers should usually mix groups (e.g. one Core + one Science + Kamal Kaka) so children see different strengths solving one problem together.
 
@@ -28,7 +28,7 @@ Cross-group rule: every episode's max-3 speakers should usually mix groups (e.g.
 | Milon–Nabil | hands vs gadgets | both methods tested fairly; both partly right |
 | Priya–Ayesha | sister-like organisers | feelings + lists; deep-rose vs baby-pink never swapped |
 | Priya–Tanu | serious + silly | Priya's look teaches joke timing |
-| Hilal–Yusuf | hope + manners brothers | new beginning with adob; Eid/chaand and salam lessons |
+| Hilal–Yusuf | hope + manners brothers | new beginning with manners; Eid moon and greeting lessons |
 | Hilal–Nabil | hope vs evidence | Hilal hopes, Nabil checks; trust plus proof |
 | Nabil–Maya | detective + inventor | clue found, device built; science-fair energy |
 | Tara–Akash | sky pair | stars + rockets; wonder with a flight plan |
@@ -38,7 +38,7 @@ Cross-group rule: every episode's max-3 speakers should usually mix groups (e.g.
 | Ayesha–Maryam | scholar pair | notebook + globe; study skills and world respect |
 | Mimi–Shapla | gentle pair | weather safety + plant care; rain-and-garden episodes |
 | Mimi–Golu | youngest pair | small and round, brave together; inclusion lessons |
-| Yusuf–Kamal Kaka | mentor + student | adob-kayda passed down; calm honest speech practice |
+| Yusuf–Kamal Kaka | mentor + student | good manners passed down; calm honest speech practice |
 | Rohan–Golu | play + snack pair | health balance without shame; walking buddies |
 | Rohan–Rafi | co-captains | teamwork, fair play, shared blame and credit |
 | Shapla–Arif | leaf + colour | nature art; drawing the garden they protect |
@@ -51,9 +51,9 @@ Cross-group rule: every episode's max-3 speakers should usually mix groups (e.g.
 ## Kamal Kaka and each group
 
 - **With Core:** the pause-button. He never takes Rafi's leadership away; he asks one question and lets the Core decide. Ayesha shows him the list, Priya tells him the feelings, Shanto summarises.
-- **With Science:** the ethics check. He asks 'proman thik ache, kintu manush-ta?' so proof stays kind; Maya and Nabil learn permission and fairness from him.
+- **With Science:** the ethics check. He asks 'the evidence is right, but what about the person?' so proof stays kind; Maya and Nabil learn permission and fairness from him.
 - **With Play/nature:** the safety-and-joy balance. He cheers Rohan's fair play, tastes Golu's shared snack, holds Mimi's umbrella logic up as wisdom, and plants beside Shapla.
-- **With Values (his own group):** Hilal, Yusuf and Arif are his apprentices in hope, manners and feeling-pictures; he is teaching them to guide others so the para always has a compass.
+- **With Values (his own group):** Hilal, Yusuf and Arif are his apprentices in hope, manners and feeling-pictures; he is teaching them to guide others so the neighbourhood always has a compass.
 
 Kamal Kaka is never a lecturer who ends fun: story first, lesson inside, kids finish the moral. He appears in at most one speaking slot of the max 3, and not in every episode — children must also solve things themselves.
 
@@ -77,8 +77,8 @@ Kamal Kaka is never a lecturer who ends fun: story first, lesson inside, kids fi
 |---|---|---|
 | Science / how things work | Nabil + Maya + Tara | proof, build, wonder |
 | Sky / space / dreams | Tara + Akash + Kamal Kaka | wonder, flight plan, grounding story |
-| Manners / adob-kayda | Yusuf + Tanu + Kamal Kaka | respect, volume lesson, guide |
-| Hope / new beginning / Eid chaand | Hilal + Yusuf + Priya | hope, manners, heart |
+| Manners / good conduct | Yusuf + Tanu + Kamal Kaka | respect, volume lesson, guide |
+| Hope / new beginning / Eid moon | Hilal + Yusuf + Priya | hope, manners, heart |
 | Nature / environment | Shapla + Milon + Mimi | plant, village, weather safety |
 | Money / bazaar / saving | Ayesha + Golu + Rafi | list, sweet-tooth, leader learns budgeting |
 | Safety (road, rain, home) | Mimi + Rohan + Kamal Kaka | preparedness, fair strength, adult guide |

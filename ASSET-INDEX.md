@@ -1,6 +1,6 @@
 # Asset Index
 
-- **Bhodro dress + bhodro hairstyle for every character (locked, Noman 2026-12-25): neat hair (no mohawk/topknot/messy styles), caps worn properly facing front, loose full-length clothing, full pants for boys, long dress/kurti/hijab for girls, no shorts, no short skirts, no tight/ripped, no exposed midriff.**
+- **Decent dress + decent hairstyle for every character (locked, Noman 2026-12-25): neat hair (no mohawk/topknot/messy styles), caps worn properly facing front, loose full-length clothing, full pants for boys, long dress/kurti/hijab for girls, no shorts, no short skirts, no tight/ripped, no exposed midriff.**
 
 Raw base: `https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/`
 
@@ -21,7 +21,7 @@ Raw base: `https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cas
 - `assets/solo/01-rafi.webp` — Rafi (curly hair, orange hoodie, teal backpack) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/01-rafi.webp
 - `assets/solo/02-tanu.webp` — Tanu (red cap worn properly facing front, lightning t-shirt, full-length khaki pants) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/02-tanu.webp
 - `assets/solo/03-shanto.webp` — Shanto (glasses, book in left hand, calm) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/03-shanto.webp
-- `assets/solo/04-milon.webp` — Milon (gamchha around neck, village boy) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/04-milon.webp
+- `assets/solo/04-milon.webp` — Milon (checked scarf around neck, village boy) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/04-milon.webp
 - `assets/solo/05-priya.webp` — Priya (two braids, deep rose pink kurti) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/05-priya.webp
 - `assets/solo/06-hilal.webp` — Hilal (yellow panjabi, crescent-moon locket) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/06-hilal.webp
 - `assets/solo/07-nabil.webp` — Nabil (headphone, magnifying glass, detective) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/07-nabil.webp
@@ -30,7 +30,7 @@ Raw base: `https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cas
 - `assets/solo/10-ayesha.webp` — Ayesha (baby-pink hijab, notebook) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/10-ayesha.webp
 - `assets/solo/11-arif.webp` — Arif (neat side-parted hair, maroon star sweater) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/11-arif.webp
 - `assets/solo/12-mimi.webp` — Mimi (bob hair, red bow, red umbrella) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/12-mimi.webp
-- `assets/solo/13-yusuf.webp` — Yusuf (white tupi, mint panjabi, tasbih) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/13-yusuf.webp
+- `assets/solo/13-yusuf.webp` — Yusuf (white prayer cap, mint panjabi, prayer beads) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/13-yusuf.webp
 - `assets/solo/14-rohan.webp` — Rohan (cheek bandage, football, full-length black track pants) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/14-rohan.webp
 - `assets/solo/15-shapla.webp` — Shapla (neat side braid, sunflower clip, potted plant) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/15-shapla.webp
 - `assets/solo/16-golu.webp` — Golu (chubby, ice-cream) — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/solo/16-golu.webp
@@ -41,7 +41,7 @@ Raw base: `https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cas
 
 ## Mega sheets (expressions / mouth faces / poses, all 20)
 
-Mega sheet layout (every character): top row 6 expressions (normal smile, big laugh, surprised, sad, mild angry, shy), middle row 4 mouth faces (closed, small o, big a, smile teeth), bottom row 4 poses (front, side, walking, signature action); exact bhodro dress, neat hair/cap front/hijab and signature prop in locked hand in every cell. Definitions in `ANIMATION-AND-LIPSYNC.md`.
+Mega sheet layout (every character): top row 6 expressions (normal smile, big laugh, surprised, sad, mild angry, shy), middle row 4 mouth faces (closed, small o, big a, smile teeth), bottom row 4 poses (front, side, walking, signature action); exact decent dress, neat hair/cap front/hijab and signature prop in locked hand in every cell. Definitions in `ANIMATION-AND-LIPSYNC.md`.
 
 - `assets/mega/01-rafi-mega.webp` — Rafi mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/01-rafi-mega.webp
 - `assets/mega/02-tanu-mega.webp` — Tanu mega sheet — https://raw.githubusercontent.com/developer-faisal06/cartoon-kids-cast-20-assets/main/assets/mega/02-tanu-mega.webp

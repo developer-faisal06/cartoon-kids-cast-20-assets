@@ -2,13 +2,13 @@
 
 Story memory for the season. Read before writing an episode, update after finishing one. Companion to `CHARACTER-BIBLE-FULL.md`, `RELATIONSHIPS.md`, `ANIMATION-AND-LIPSYNC.md`, `EPISODE-RULES.md`.
 
-- **Bhodro dress + bhodro hairstyle for every character (locked, Noman 2026-12-25): neat hair (no mohawk, no topknot, no messy styles), caps worn properly facing front and never backwards, loose full-length clothing, full pants for boys, long dress/kurti/hijab for girls, no shorts, no short skirts, no tight/ripped clothing, no exposed midriff.**
+- **Decent dress + decent hairstyle for every character (locked, Noman 2026-12-25): neat hair (no mohawk, no topknot, no messy styles), caps worn properly facing front and never backwards, loose full-length clothing, full pants for boys, long dress/kurti/hijab for girls, no shorts, no short skirts, no tight/ripped clothing, no exposed midriff.**
 
 ## Continuity rules (locked)
 
 - **Changes persist, no reset:** growth steps, relationship repairs, new items/places and learned skills stay true in later episodes. A character never un-learns last episode's lesson for a cheap joke.
 - **Prop/backstory facts fixed:** signature prop, prop hand, dress hex colours, ages, heights, family/background facts and catchphrases in the bible never change. New facts added in an episode are logged below and become fixed.
-- **Bhodro always:** neat hair, caps properly facing front, loose full-length clothing, full pants for boys, long dress/kurti/hijab for girls — in every scene, including sports, rain and celebration scenes.
+- **Decent always:** neat hair, caps properly facing front, loose full-length clothing, full pants for boys, long dress/kurti/hijab for girls — in every scene, including sports, rain and celebration scenes.
 - **Voices fixed:** pitch/speed/tone per bible voice map; a voice never swaps between characters.
 - **Kindness fixed:** friendly conflict only, repair shown, episode ends with lesson and hope (see ANIMATION-AND-LIPSYNC.md emotion limits).
 - **Max 3 speaking** per 30s episode; non-speakers do not mouth dialogue.
@@ -51,7 +51,7 @@ Progress columns stay blank until an episode touches the character; fill episode
 | 6 | Hilal | hope without a timetable | hope-keeper who also finishes on time |  |  | one dream given a date/step; hope stays, drift shrinks |
 | 7 | Nabil | proof first, feelings later | fair detective: evidence plus empathy |  |  | one kind question before one conclusion; suspicion softens, skill stays |
 | 8 | Tara | endless questions, little sleep | young astronomer with discipline and wonder intact |  |  | one question saved for tomorrow / one on-time sleep; wonder never dims |
-| 9 | Rasel | starts everything, finishes half | reliable young maker the para trusts |  |  | one job finished and shown; half-done pile shrinks permanently |
+| 9 | Rasel | starts everything, finishes half | reliable young maker the neighbourhood trusts |  |  | one job finished and shown; half-done pile shrinks permanently |
 | 10 | Ayesha | note everything or panic | calm organiser with a relaxed mind |  |  | one small thing remembered without writing; anxiety eases for good |
 | 11 | Arif | hidden sketchbook | confident young artist whose pictures teach |  |  | one page shown proudly; hiding habit shrinks permanently |
 | 12 | Mimi | runs into rain, fears being left | small but trusted weather-safety captain |  |  | one safe-rain choice / one time she is chosen first; confidence persists |
@@ -61,14 +61,14 @@ Progress columns stay blank until an episode touches the character; fill episode
 | 16 | Golu | jokes first so nobody teases | confident jolly boy, healthy and secure |  |  | one proud healthy choice / one time accepting love without a joke; security persists |
 | 17 | Maya | hides failures, breaks things | confident young inventor who teaches retrying |  |  | one failure shown and logged; hiding habit fades for good |
 | 18 | Kamal Kaka | long stories, full answers | guide who makes himself less needed every season |  |  | one shorter story / one lesson finished by a kid; never resets to lecture mode |
-| 19 | Maryam | facts from paper only | young world-citizen who connects para to planet |  |  | one real-person connection per fact; paper-only habit fades |
+| 19 | Maryam | facts from paper only | young world-citizen who connects neighbourhood to planet |  |  | one real-person connection per fact; paper-only habit fades |
 | 20 | Akash | dream big, study little | disciplined dreamer with a flight plan |  |  | one study step logged like a flight test; dream stays, drift shrinks |
 
 ## Pre-episode contradiction checklist
 
 - [ ] Speaking trio chosen from RELATIONSHIPS.md casting guide; max 3 speaking, no narrator
 - [ ] Each speaker's age/height/face/hair/dress hex/prop hand checked against bible + mega sheet
-- [ ] Bhodro check: neat hair, caps front, loose full-length, full pants / long dress-kurti-hijab
+- [ ] Decent check: neat hair, caps front, loose full-length, full pants / long dress-kurti-hijab
 - [ ] Voice pitch/speed/tone per bible map; test line remembered; no noisy child voice
 - [ ] Growth: script uses each character's current tracker state, adds one small step, no reset
 - [ ] Relationships: pair bond/friction and last repair respected; conflict friendly, repair shown
