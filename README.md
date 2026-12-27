@@ -1,6 +1,22 @@
 # Cartoon Kids Cast 20 — Assets
 
-> **AI INSTRUCTION (token saving): For normal video/episode work, read ONLY `CHARACTER-LOW-TOKEN.md`.** It contains the locked style, backgrounds, and all 20 characters in compact code. Open `CHARACTER-BIBLE-FULL.md` (full detail) only when a needed detail is missing from the low-token file. Dialogue is not fixed in this repo: write fresh dialogue for each video/story; catchphrases are voice-test examples only. All text in this repo is English only.
+## START HERE — IF YOU RECEIVED ONLY THIS LINK
+
+You have everything you need in this repo. Do not ask for character details, backgrounds, style, or rules — they are all here.
+
+1. **Read only `CHARACTER-LOW-TOKEN.md`** (low token). It has the locked style/model, backgrounds, voices, rules, and all 20 characters in compact code. Open `CHARACTER-BIBLE-FULL.md` only if a needed detail is missing there.
+2. **Use only these characters, backgrounds, style, and voices.** Do not invent new characters or change outfits, hair, or colours.
+3. **Dialogue is not fixed.** Write fresh dialogue for each story. Catchphrases in the files are voice-test examples only.
+4. **If the user gives a story, make the video directly** (direct video generation only — no assembled/motion video from images):
+   - 30 seconds = 6 short clips stitched into one file.
+   - 2 minutes = 4 parts x 30 seconds, stitched into one file.
+   - Short Bengali dialogue, punchline at the end, max 3 speaking characters.
+   - Dialogue comes from the characters' mouths; the speaking character's mouth must move with the voice. No narrator.
+   - Send the final video file only, no explanation.
+   - If direct video generation is unavailable in your account, say so clearly in one line. Do not send an image or motion video instead.
+5. **If no story is given, ask only for the story in one short line.** Nothing else.
+
+All text in this repo is English only.
 
 Noman's new 20-character Bangladeshi kids cartoon cast package: character bible (15-layer deepening), relationships, animation/lip-sync, continuity, production plan, episode rules, cast sheets, solo references, mega sheets and background sheets — everything in one repo so any AI/Muse account can build consistent episodes from this single link.
 
